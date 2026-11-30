@@ -80,9 +80,17 @@
         "https://kingshot.net/zh-CN/gift-codes/redeem",
         "https://kingshotwiki.com/giftcodes/"
       ]
+    },
+    "SAUL1130": {
+      "first_seen_jst": "2026-11-30T16:46:40+09:00",
+      "released_at": null,
+      "sources": [
+        "https://kingshot.net/gift-codes/redeem",
+        "https://kingshot.net/zh-CN/gift-codes/redeem"
+      ]
     }
   },
-  "checked_at_jst": "2026-11-30T10:29:28+09:00",
+  "checked_at_jst": "2026-11-30T16:46:40+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
@@ -90,11 +98,11 @@
     },
     "https://kingshot.net/gift-codes/redeem": {
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     "https://kingshot.net/zh-CN/gift-codes/redeem": {
       "status": "ok",
-      "count": 4
+      "count": 5
     }
   }
 }
