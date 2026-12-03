@@ -88,9 +88,18 @@
         "https://kingshot.net/gift-codes/redeem",
         "https://kingshot.net/zh-CN/gift-codes/redeem"
       ]
+    },
+    "HUGITOUT": {
+      "first_seen_jst": "2026-12-03T23:25:07+09:00",
+      "released_at": null,
+      "sources": [
+        "https://kingshotwiki.com/giftcodes/",
+        "https://kingshot.net/gift-codes/redeem",
+        "https://kingshot.net/zh-CN/gift-codes/redeem"
+      ]
     }
   },
-  "checked_at_jst": "2026-12-03T17:43:07+09:00",
+  "checked_at_jst": "2026-12-03T23:25:07+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
@@ -98,11 +107,11 @@
     },
     "https://kingshot.net/gift-codes/redeem": {
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     "https://kingshot.net/zh-CN/gift-codes/redeem": {
       "status": "ok",
-      "count": 4
+      "count": 5
     }
   }
 }
