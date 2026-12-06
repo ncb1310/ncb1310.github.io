@@ -99,7 +99,7 @@
       ]
     }
   },
-  "checked_at_jst": "2026-12-06T04:03:57+09:00",
+  "checked_at_jst": "2026-12-06T10:24:26+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
@@ -107,11 +107,11 @@
     },
     "https://kingshot.net/gift-codes/redeem": {
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     "https://kingshot.net/zh-CN/gift-codes/redeem": {
       "status": "ok",
-      "count": 5
+      "count": 4
     }
   }
 }
