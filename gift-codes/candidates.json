@@ -116,19 +116,19 @@
       ]
     }
   },
-  "checked_at_jst": "2026-12-15T19:04:32+09:00",
+  "checked_at_jst": "2026-12-16T14:56:22+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
       "count": 4
     },
     "https://kingshot.net/gift-codes/redeem": {
-      "status": "ok",
-      "count": 4
+      "status": "unavailable",
+      "reason": "The read operation timed out"
     },
     "https://kingshot.net/zh-CN/gift-codes/redeem": {
       "status": "ok",
-      "count": 4
+      "count": 3
     }
   }
 }
