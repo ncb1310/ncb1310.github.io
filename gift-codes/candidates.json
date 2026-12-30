@@ -172,9 +172,17 @@
         "https://kingshot.net/gift-codes/redeem",
         "https://kingshot.net/zh-CN/gift-codes/redeem"
       ]
+    },
+    "KS2027": {
+      "first_seen_jst": "2026-12-31T04:29:54+09:00",
+      "released_at": null,
+      "sources": [
+        "https://kingshot.net/gift-codes/redeem",
+        "https://kingshot.net/zh-CN/gift-codes/redeem"
+      ]
     }
   },
-  "checked_at_jst": "2026-12-30T15:22:04+09:00",
+  "checked_at_jst": "2026-12-31T04:29:54+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
@@ -182,11 +190,11 @@
     },
     "https://kingshot.net/gift-codes/redeem": {
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     "https://kingshot.net/zh-CN/gift-codes/redeem": {
       "status": "ok",
-      "count": 5
+      "count": 6
     }
   }
 }
