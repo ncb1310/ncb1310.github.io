@@ -188,9 +188,17 @@
         "https://kingshot.net/gift-codes/redeem",
         "https://kingshot.net/zh-CN/gift-codes/redeem"
       ]
+    },
+    "LUCKY27": {
+      "first_seen_jst": "2027-01-01T15:51:42+09:00",
+      "released_at": null,
+      "sources": [
+        "https://kingshot.net/gift-codes/redeem",
+        "https://kingshot.net/zh-CN/gift-codes/redeem"
+      ]
     }
   },
-  "checked_at_jst": "2027-01-01T04:49:35+09:00",
+  "checked_at_jst": "2027-01-01T15:51:42+09:00",
   "checks": {
     "https://kingshotwiki.com/giftcodes/": {
       "status": "ok",
